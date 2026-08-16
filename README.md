@@ -1,5 +1,5 @@
 # Git Lab
-My first Git repository.
+A classroom Git repository for Lab 01.
 This repository is the deliverable for Lab 01 (SE Principles & Practices).
 
 ## About
